@@ -1131,6 +1131,8 @@ body::after{display:none !important}
 .nw-plan .pr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .nw-plan .pr b{font-size:30px;font-weight:600;letter-spacing:-0.02em}
 .nw-plan .pr span{font-family:'Geist Mono',monospace;font-size:13px;color:#50565C}
+.nw-plan .pr .launch{flex-basis:100%;font-style:normal;font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#FF8FBF}
+.nw-plan .pr .was{font-family:'Geist Mono',monospace;font-size:16px;color:#8592A6;text-decoration:line-through;text-decoration-thickness:1.5px}
 .plan-founder{max-width:640px;margin:0 auto 22px;padding:16px 22px;border-radius:18px;text-align:center;display:grid;gap:6px;border:1px solid rgba(255,79,154,.45);background:radial-gradient(120% 120% at 50% 0%,rgba(255,79,154,.16),rgba(255,79,154,0) 70%),#121826}
 .plan-founder .pk{font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#FF8FBF}
 .plan-founder p{margin:0;font-size:16px;line-height:1.5;color:#C5CCD6}
@@ -1533,9 +1535,11 @@ html[lang="en"] .l-es,html:not([lang="en"]) .l-en{display:none !important}
 .nw-plan{display:flex;flex-direction:column}
 .nw-plan .ps{margin-top:auto}
 .plan-cta{justify-self:start;align-self:flex-start;margin-top:6px;height:44px;padding:0 20px;border-radius:999px;display:inline-flex;align-items:center;font-size:14px;font-weight:600;text-decoration:none;color:#E9EEF6;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04)}
-@media (hover:hover) and (pointer:fine){.plan-cta:hover{border-color:rgba(255,255,255,.4);color:#FFFFFF}}
-.nw-plan.pro .plan-cta{background:#FFFFFF;color:#0B0F17;border-color:#FFFFFF}
-@media (hover:hover) and (pointer:fine){.nw-plan.pro .plan-cta:hover{color:#0B0F17}}
+/* El botón de un plan se pone blanco al pasar el ratón por su tarjeta (ninguno lo está de serie) */
+.plan-cta{transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+@media (hover:hover) and (pointer:fine){.nw-plan:hover .plan-cta,.plan-cta:focus-visible{background:#FFFFFF;color:#0B0F17;border-color:#FFFFFF}}
+.plan-cta:focus-visible{background:#FFFFFF;color:#0B0F17;border-color:#FFFFFF}
+@media (prefers-reduced-motion:reduce){.plan-cta{transition:none}}
 @media (max-width: 960px){.nw-steps .mini{height:auto;min-height:150px}}
 
 /* ===== Movimiento al estilo de la referencia (19 nov 2026) ===== */
@@ -1935,14 +1939,14 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-
     <div class="nw-plans" data-kind="ofreces" aria-label="Planes si ofreces servicios">
       <div class="nw-plan">
         <div class="pn" data-plan="starter"><b>Starter</b><span class="pp">Para empezar</span></div>
-        <div class="pr"><b>29 €</b><span>al mes + IVA</span></div>
+        <div class="pr"><em class="launch">Precio de lanzamiento</em><s class="was">29 €</s><b>19,90 €</b><span>al mes + IVA</span></div>
         <ul><li>1 servicio publicado</li><li>Agenda</li><li>Te reservan solo tus colaboradores: hasta 10</li><li>5 colegas para pasaros reservas</li><li>2 usuarios: 1 administrador y 1 usuario o encargado</li><li>Informes básicos</li><li>1 ubicación</li></ul>
         <p class="ps">Puesta en marcha y soporte estándar</p>
         <a class="plan-cta" href="#acceso-final-sec" data-rq>Empezar con Starter</a>
       </div>
       <div class="nw-plan pro">
         <div class="pn" data-plan="pro"><b>Pro<span class="dot-p">.</span></b><span class="pp">Para crecer</span></div>
-        <div class="pr"><b>44,95 €</b><span>al mes + IVA</span></div>
+        <div class="pr"><em class="launch">Precio de lanzamiento</em><s class="was">44,95 €</s><b>29,90 €</b><span>al mes + IVA</span></div>
         <ul><li>Hasta 6 servicios publicados</li><li>Agenda y Google Calendar</li><li>Te reserva toda la red Favent</li><li>25 colaboradores y 10 colegas</li><li>5 usuarios, hasta 2 administradores</li><li>Informes completos y extracto CSV</li><li>2 ubicaciones</li></ul>
         <p class="ps">Puesta en marcha y soporte personal</p>
         <a class="plan-cta" href="#acceso-final-sec" data-rq>Empezar con Pro</a>
@@ -1958,14 +1962,14 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-
     <div class="nw-plans" data-kind="recomiendas" aria-label="Planes si recomiendas">
       <div class="nw-plan">
         <div class="pn" data-plan="starter"><b>Starter</b><span class="pp">Para empezar</span></div>
-        <div class="pr"><b>29 €</b><span>al mes + IVA</span></div>
+        <div class="pr"><em class="launch">Precio de lanzamiento</em><s class="was">29 €</s><b>19,90 €</b><span>al mes + IVA</span></div>
         <ul><li>Reservas a tus colaboradores: hasta 20</li><li>1 código QR</li><li>Catálogo en el orden de serie</li><li>Informes básicos</li><li>2 usuarios: 1 administrador y 1 usuario o encargado</li></ul>
         <p class="ps">Puesta en marcha y soporte estándar</p>
         <a class="plan-cta" href="#acceso-final-sec" data-rq>Empezar con Starter</a>
       </div>
       <div class="nw-plan pro">
         <div class="pn" data-plan="pro"><b>Pro<span class="dot-p">.</span></b><span class="pp">Para crecer</span></div>
-        <div class="pr"><b>44,95 €</b><span>al mes + IVA</span></div>
+        <div class="pr"><em class="launch">Precio de lanzamiento</em><s class="was">44,95 €</s><b>29,90 €</b><span>al mes + IVA</span></div>
         <ul><li>Reservas a tus colaboradores y a toda la red Favent</li><li>2 códigos QR</li><li>Ordenas tu catálogo</li><li>Colaboradores sin límite</li><li>Informes avanzados y extracto CSV</li><li>5 usuarios, hasta 2 administradores</li></ul>
         <p class="ps">Puesta en marcha y soporte personal</p>
         <a class="plan-cta" href="#acceso-final-sec" data-rq>Empezar con Pro</a>
@@ -1978,7 +1982,6 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-
         <a class="plan-cta" href="#acceso-final-sec" data-rq>Hablar con Favent</a>
       </div>
     </div>
-    <p class="plan-note">Precios desde el 15 de febrero de 2027. Además, el cliente paga unos gastos de gestión del 3 % de lo que paga en la app; a las empresas no se les descuenta nada por reserva.</p>
   </section>
   </div>
 
@@ -1989,7 +1992,7 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-
       <h2 id="h-preguntas">Lo que nos suelen preguntar<span class="dot-p">.</span></h2>
     </div>
     <div class="nw-faq">
-      <details><summary>¿Cuánto cuesta?</summary><p>Starter, 29 € al mes; Pro, 44,95 € al mes (+ IVA); Enterprise, a medida. Con el precio fundador, el plan Pro todo 2027 por 99 € + IVA: si nos mandas tu solicitud antes del 15 de febrero de 2027 y te aceptamos, mantienes ese precio (solo 100 plazas). No pagas nada hasta el 15 de febrero. Además, el cliente paga unos gastos de gestión del 3 % de lo que se paga en la app; a las empresas no se les descuenta nada por reserva.</p></details>
+      <details><summary>¿Cuánto cuesta?</summary><p>Precio de lanzamiento: Starter, 19,90 € al mes en lugar de 29 €; Pro, 29,90 € al mes en lugar de 44,95 € (+ IVA); Enterprise, a medida. Con el precio fundador, el plan Pro todo 2027 por 99 € + IVA: si nos mandas tu solicitud antes del 15 de febrero de 2027 y te aceptamos, mantienes ese precio (solo 100 plazas). No pagas nada hasta el 15 de febrero. Además, el cliente paga unos gastos de gestión del 3 % de lo que se paga en la app; a las empresas no se les descuenta nada por reserva.</p></details>
       <details><summary>¿Cómo y cuándo cobro?</summary><p>Con Stripe, directamente en tu cuenta bancaria. La comisión y el resto de la señal se envían al canjear el QR.</p></details>
       <details><summary>¿Y si el cliente cancela?</summary><p>Con más de 72 horas, se le devuelve la señal. Si cancela después o no se presenta, la señal no se devuelve y se reparte como si se hubiera prestado.</p></details>
       <details><summary>¿El cliente ve mi comisión?</summary><p>No. El cliente solo ve el precio, lo que paga ahora y lo que paga en el lugar.</p></details>
@@ -2168,8 +2171,8 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-
           <label class="rq-f rq-wide"><span>Email de la empresa</span><input id="email-final" name="email" type="email" required autocomplete="email" maxlength="160"></label>
           <label class="rq-f rq-wide"><span>Plan</span><select name="plan">
             <option>Precio fundador: Pro todo 2027 por 99 € + IVA</option>
-            <option>Starter: 29 € al mes + IVA</option>
-            <option>Pro: 44,95 € al mes + IVA</option>
+            <option>Starter: 19,90 € al mes + IVA</option>
+            <option>Pro: 29,90 € al mes + IVA</option>
             <option>Enterprise: a medida</option>
           </select></label>
         </div>
@@ -2849,6 +2852,9 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-
     "Plan Pro todo 2027 por 99 € + IVA.": "Pro plan for all of 2027 for €99 + VAT.",
     "29 €": "€29",
     "44,95 €": "€44.95",
+    "19,90 €": "€19.90",
+    "29,90 €": "€29.90",
+    "Precio de lanzamiento": "Launch price",
     "al mes + IVA": "per month + VAT",
     "según tu negocio": "for your business",
     "Para grupos": "For groups",
@@ -2883,8 +2889,8 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-
     "Web": "Website",
     "Plan": "Plan",
     "Precio fundador: Pro todo 2027 por 99 € + IVA": "Founding price: Pro for all of 2027 for €99 + VAT",
-    "Starter: 29 € al mes + IVA": "Starter: €29 per month + VAT",
-    "Pro: 44,95 € al mes + IVA": "Pro: €44.95 per month + VAT",
+    "Starter: 19,90 € al mes + IVA": "Starter: €19.90 per month + VAT",
+    "Pro: 29,90 € al mes + IVA": "Pro: €29.90 per month + VAT",
     "Enterprise: a medida": "Enterprise: tailored",
     "Cuéntanos algo más": "Tell us more",
     "Qué ofreces o a quién recomiendas, cuántos barcos o habitaciones…": "What you offer or who you refer, how many boats or rooms…",
@@ -2893,8 +2899,7 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-
     "Gracias. Hemos recibido tu solicitud: te escribimos pronto.": "Thank you. We have received your request: we will be in touch soon.",
     "Déjanos los datos de tu empresa. Favent revisa cada solicitud y te escribe en cuanto tengas acceso. Si la mandas antes del 15 de febrero y te aceptamos, mantienes el precio fundador.": "Leave us your business details. Favent reviews every request and writes to you as soon as you have access. If you send it before 15 February and we accept you, you keep the founding price.",
     "Si nos mandas tu solicitud antes del 15 de febrero y te aceptamos, mantienes este precio. Solo 100 plazas.": "If you send your request before 15 February and we accept you, you keep this price. Only 100 places.",
-    "Precios desde el 15 de febrero de 2027. Además, el cliente paga unos gastos de gestión del 3 % de lo que paga en la app; a las empresas no se les descuenta nada por reserva.": "Prices from 15 February 2027. On top of that, the client pays a 3% service fee on what they pay in the app; businesses pay nothing per booking.",
-    "Starter, 29 € al mes; Pro, 44,95 € al mes (+ IVA); Enterprise, a medida. Con el precio fundador, el plan Pro todo 2027 por 99 € + IVA: si nos mandas tu solicitud antes del 15 de febrero de 2027 y te aceptamos, mantienes ese precio (solo 100 plazas). No pagas nada hasta el 15 de febrero. Además, el cliente paga unos gastos de gestión del 3 % de lo que se paga en la app; a las empresas no se les descuenta nada por reserva.": "Starter, €29 per month; Pro, €44.95 per month (+ VAT); Enterprise, tailored. With the founding price, the Pro plan for all of 2027 costs €99 + VAT: if you send your request before 15 February 2027 and we accept you, you keep that price (only 100 places). You pay nothing until 15 February. On top of that, the client pays a 3% service fee on what is paid in the app; businesses pay nothing per booking.",
+    "Precio de lanzamiento: Starter, 19,90 € al mes en lugar de 29 €; Pro, 29,90 € al mes en lugar de 44,95 € (+ IVA); Enterprise, a medida. Con el precio fundador, el plan Pro todo 2027 por 99 € + IVA: si nos mandas tu solicitud antes del 15 de febrero de 2027 y te aceptamos, mantienes ese precio (solo 100 plazas). No pagas nada hasta el 15 de febrero. Además, el cliente paga unos gastos de gestión del 3 % de lo que se paga en la app; a las empresas no se les descuenta nada por reserva.": "Launch price: Starter, €19.90 per month instead of €29; Pro, €29.90 per month instead of €44.95 (+ VAT); Enterprise, tailored. With the founding price, the Pro plan for all of 2027 costs €99 + VAT: if you send your request before 15 February 2027 and we accept you, you keep that price (only 100 places). You pay nothing until 15 February. On top of that, the client pays a 3% service fee on what is paid in the app; businesses pay nothing per booking.",
     "Te reservan solo tus colaboradores: hasta 10": "Only your partners book with you: up to 10",
     "5 colegas para pasaros reservas": "5 peers to pass bookings to each other",
     "2 usuarios: 1 administrador y 1 usuario o encargado": "2 users: 1 administrator and 1 user or manager",
