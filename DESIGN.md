@@ -544,7 +544,6 @@ Palabra gigante «favent.» en Michroma (clamp(52px, 14.5vw, 205px), interlinead
 ## Known Gaps
 
 - Los favicons e iconos se generan a partir de HTML con las fuentes reales; si cambia el logotipo, hay que regenerarlos.
-- No hay páginas legales (privacidad, condiciones) ni email de contacto: los enlaces del pie están ocultos.
-- El formulario no está conectado (`FORM_ENDPOINT` vacío): muestra error en cada envío.
+- No hay páginas legales (privacidad, condiciones): sus enlaces del pie siguen ocultos hasta que existan. El email de contacto (info@favent.es) sí está.
 - Las interfaces de ejemplo tienen su propio sistema visual claro, heredado de versiones anteriores; no está documentado componente a componente.
 - No se ha validado con `npx @google/design.md lint DESIGN.md`.

@@ -70,8 +70,7 @@ Resumen (el detalle está en `DESIGN.md`):
 1b. Dominio favent.es: redirigir (301) a https://www.favent.app desde el proveedor del dominio; GitHub Pages solo admite un dominio por repositorio y el `CNAME` se queda en www.favent.app.
 2. Páginas legales: aviso legal, política de privacidad y cookies (RGPD/LSSI). Enlazarlas desde el pie.
 3. Sustituir marcadores de logos y fotos cuando haya material real.
-4. Versión en inglés de la web.
-5. Metadatos para compartir (Open Graph, imagen social).
+4. Versión en inglés: hecha (botón de idioma y páginas en inglés); faltan los vídeos del recorrido en inglés.
 
 ## Contexto legal y de negocio (no reflejar en la web sin validar)
 - Marca: existe una marca española registrada "Faventy" (clase 42). Pendiente opinión de un agente de marcas antes de registrar "Favent".
